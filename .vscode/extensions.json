@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-playwright.playwright",
+    "ms-azuretools.vscode-docker",
+    "humao.rest-client",
+    "rangav.vscode-thunder-client"
+  ]
+}

@@ -1,0 +1,11 @@
+steps:
+  - action: open_url
+    target: https://example.com
+  - action: wait_selector
+    target: review_button
+  - action: click
+    target: review_button
+  - action: extract
+    target: review_card
+  - action: store
+    target: review_card

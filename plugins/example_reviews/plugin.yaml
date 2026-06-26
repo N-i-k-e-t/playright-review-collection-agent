@@ -1,0 +1,11 @@
+name: example_reviews
+version: 1.0.0
+supported_domains:
+  - example.com
+  - reviewsite.example
+auth_type: none
+rate_limits:
+  requests_per_minute: 30
+capabilities:
+  review_collection: true
+  pagination: true

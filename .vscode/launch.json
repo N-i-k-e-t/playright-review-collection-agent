@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug execution engine",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/workers/engine/execution_engine.py",
+      "args": ["--plugin", "example_reviews", "--debug"],
+      "env": { "PWDEBUG": "0" },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Playwright Inspector",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/workers/engine/execution_engine.py",
+      "args": ["--plugin", "example_reviews", "--debug"],
+      "env": { "PWDEBUG": "1" },
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug FastAPI",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--reload", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend"
+    },
+    {
+      "name": "Debug worker",
+      "type": "python",
+      "request": "launch",
+      "module": "celery",
+      "args": ["-A", "workers.celery_app", "worker", "--concurrency=1", "--loglevel=info"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

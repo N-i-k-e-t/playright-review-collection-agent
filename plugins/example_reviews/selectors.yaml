@@ -1,0 +1,7 @@
+review_button: { css: "button" }
+review_card: { css: "article" }
+review_text: { css: "p" }
+author: { css: "h2" }
+rating: { css: "span" }
+date: { css: "time" }
+host_reply: { css: "aside" }
